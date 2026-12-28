@@ -40,6 +40,9 @@ using Xunit;
 
 namespace StreamSplitter.Api.Tests.Integration
 {
+    // Same collection as ExternalFlowsControllerTests: both create a ServiceHost, which publishes itself
+    // through the static ServiceHost.Current, so they must not run in parallel.
+    [Collection("ServiceHost")]
     public class ServiceHostConcurrencyIntegrationTests : IDisposable
     {
         #region [ Members ]

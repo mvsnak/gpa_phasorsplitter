@@ -162,6 +162,10 @@
     <Compile Include="ServiceHost.Designer.cs">
       <DependentUpon>ServiceHost.cs</DependentUpon>
     </Compile>
+    <Compile Include="ServiceHost.ExternalFlows.cs">
+      <SubType>Component</SubType>
+      <DependentUpon>ServiceHost.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\AssemblyAttributes.cs" />
@@ -180,8 +184,12 @@
     <Compile Include="Api\Models\CreateConnectionRequest.cs" />
     <Compile Include="Api\Models\ConnectionStatusDto.cs" />
     <Compile Include="Api\Models\UpdateConnectionRequest.cs" />
+    <Compile Include="Api\Models\ExternalFlowDto.cs" />
+    <Compile Include="Api\Models\ExternalFlowsResponseDto.cs" />
     <Compile Include="Api\BoundedMultipartMemoryStreamProvider.cs" />
+    <Compile Include="Api\ExternalFlowConnectionStringParser.cs" />
     <Compile Include="Api\Controllers\ConnectionsController.cs" />
+    <Compile Include="Api\Controllers\ExternalFlowsController.cs" />
     <Compile Include="Api\Filters\FileUploadOperationFilter.cs" />
     <Compile Include="Api\Startup.cs" />
   </ItemGroup>
